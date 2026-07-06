@@ -6,5 +6,9 @@
     {
         "package": "ksformat",
         "url": "https://github.com/crow16384/ksformat"
+    },
+    {
+        "package": "ksCompare",
+        "url": "https://github.com/al-garik/ksCompare"
     }
 ]
