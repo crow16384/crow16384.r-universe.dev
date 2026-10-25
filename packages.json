@@ -10,5 +10,9 @@
     {
         "package": "ksCompare",
         "url": "https://github.com/al-garik/ksCompare"
+    },
+    {
+        "package": "kstools",
+        "url": "https://github.com/crow16384/kstools"
     }
 ]
